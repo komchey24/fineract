@@ -154,6 +154,9 @@ public interface LoanApiConstants {
     String isTopup = "isTopup";
     String loanIdToClose = "loanIdToClose";
     String topupAmount = "topupAmount";
+    String payoffChargeAmount = "payoffChargeAmount";
+    // on-demand (specified due date) loan charge, one per currency, that a payoff at disbursement is booked against
+    String PAYOFF_CHARGE_NAME = "Payoff Charge";
 
     String statusAttributeName = "status";
     String subStatusAttributeName = "subStatus";

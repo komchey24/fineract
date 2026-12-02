@@ -28,4 +28,7 @@ public interface ChargeRepository extends JpaRepository<Charge, Long>, JpaSpecif
 
     @Query("select lc.id from WorkingCapitalLoanCharge lc where lc.charge.id = :chargeId and lc.active = true")
     Optional<Long> isAnyWorkingCapitalLoansAssociateWithThisCharge(@Param("chargeId") Long chargeId);
+
+    Optional<Charge> findFirstByNameAndCurrencyCodeAndChargeAppliesToAndChargeTimeTypeAndActiveTrueAndDeletedFalse(String name,
+            String currencyCode, Integer chargeAppliesTo, Integer chargeTimeType);
 }
