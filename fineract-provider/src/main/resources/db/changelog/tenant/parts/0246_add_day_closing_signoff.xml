@@ -21,6 +21,7 @@
 -->
 <databaseChangeLog xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
                    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
     <!-- One sign-off per business date for the Daily Closing page, with a snapshot of the differences at sign-off. -->
     <changeSet author="fineract" id="1">
         <preConditions onFail="MARK_RAN">
